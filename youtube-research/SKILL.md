@@ -1,5 +1,5 @@
 ---
-name: tubefield-research
+name: tubefield
 description: "Use TubeField (tubefield.com) for YouTube-native research: search videos, inspect metadata, read transcripts, sample public comments, and analyze playlists or channels when tools are available. Use when the user asks what YouTube users, commenters, creators, reviewers, fans, customers, or audiences say or think; asks to summarize, quote, compare, fact-check, monitor, or analyze YouTube videos/channels/playlists; asks for product, brand, market, launch, trend, or sentiment research where the discussion is happening on YouTube; or when web search would miss spoken video content and comment-section evidence."
 ---
 
